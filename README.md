@@ -94,6 +94,17 @@ HEIC, el formato de los iPhone, necesita los complementos de Windows para ese fo
 
 **¿Cómo lo actualizo?** Imax avisa cuando hay una versión nueva. También puedes usar **Buscar actualizaciones** en el menú `⋯`.
 
+**¿El antivirus interrumpe las actualizaciones?** Algunos, como AVG, analizan cada versión nueva porque todavía la conocen pocas personas, y pueden detener el instalador. Lo más sencillo es esperar a que termine el análisis y volver a pulsar **Actualizar**. Si se repite, puedes añadir estas dos carpetas a las excepciones del antivirus:
+
+| Carpeta | Qué contiene |
+|---|---|
+| `%LOCALAPPDATA%\Imax` | El programa |
+| `%LOCALAPPDATA%\com.imax.app\actualizar` | El instalador que descarga Imax. Aparece con la primera actualización desde la 0.1.2 |
+
+Para ver la ruta completa, pega cada una en la barra de direcciones del Explorador y pulsa `Entrar`. En AVG están en **Menú → Configuración → General → Excepciones**; si te pide una ruta, termínala en `\*` para incluir lo que hay dentro.
+
+Es opcional: el antivirus dejará de revisar esas carpetas, así que añade solo esas dos, nunca `Descargas` ni el disco entero, y descarga Imax únicamente desde esta página.
+
 **¿Cómo lo desinstalo?** En **Configuración → Aplicaciones → Aplicaciones instaladas**. Tus fotos no se tocan.
 
 **¿Dónde está el código?** Este repositorio solo contiene los instaladores; el código no es público. Las licencias de las bibliotecas que usa Imax están en `LICENCIAS.txt`, en la carpeta de instalación.
@@ -110,6 +121,8 @@ HEIC, el formato de los iPhone, necesita los complementos de Windows para ese fo
 - **Convert:** resize, rename or change the format of many photos at once, always as copies.
 
 **Install:** download `Imax-…-setup.exe` from the [latest release](https://github.com/Pyter429/imax-releases/releases/latest) and open it. Requires 64-bit Windows 11; no administrator rights needed. Windows may warn about an unknown publisher because Imax does not have a paid certificate yet.
+
+**Antivirus interrupting updates?** Some, such as AVG, scan every new version and may stop the installer. Wait for the scan to finish and try again. If it keeps happening, you can add `%LOCALAPPDATA%\Imax` and `%LOCALAPPDATA%\com.imax.app\actualizar` to its exceptions. This is optional: your antivirus will stop checking those two folders.
 
 **Privacy:** no accounts, ads or usage tracking. Imax only connects to GitHub to check for and download updates, and you can turn off the automatic check. Updates are signed and never install without your permission.
 
