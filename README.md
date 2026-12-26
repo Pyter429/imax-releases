@@ -2,7 +2,7 @@
   <img src="imagenes/logo.svg" width="96" alt="Logotipo de Imax">
   <h1>Imax</h1>
   <p>Visualizador y editor de imágenes para Windows 11.<br>Rápido, ligero y sin conexión: tus fotos no salen de tu equipo.</p>
-  <p><a href="https://github.com/Pyter429/imax-releases/releases/latest"><b>Descargar la última versión</b></a></p>
+  <p><a href="https://github.com/Pyter429/imax-releases/releases/latest"><b>Descargar la última versión</b></a> · <a href="#english">English</a></p>
 </div>
 
 ![Imax con una imagen abierta y las miniaturas de la carpeta](imagenes/visor.png)
@@ -30,7 +30,9 @@
 |---|---|
 | ![Editor con los filtros](imagenes/filtros.png) | ![Búsqueda de la palabra «recibo»](imagenes/buscar.png) |
 
-![Foto de un recibo de ejemplo, enderezada y con el teléfono y el correo tapados](imagenes/tapar.png)
+**De una foto torcida a un documento limpio**, con el teléfono y el correo tapados:
+
+![Imax detecta la hoja en la foto de un recibo de ejemplo, la endereza y tapa el teléfono y el correo](imagenes/documento.gif)
 
 ## Instalar
 
@@ -83,7 +85,7 @@ HEIC, el formato de los iPhone, necesita los complementos de Windows para ese fo
 
 ## Conviene saber
 
-- La interfaz está solo en español.
+- La interfaz está en español. **Próximamente también en inglés.**
 - Abrir un PDF convierte sus páginas en imágenes: el PDF nuevo no conserva enlaces ni formularios. No abre los que tienen contraseña.
 - El lector de texto puede equivocarse o saltarse algún renglón, sobre todo con letra a mano. Antes de compartir un documento con datos tapados, revísalo.
 - Las medidas de las fotos para trámites son las habituales. Confirma siempre las que pide tu trámite.
@@ -95,5 +97,20 @@ HEIC, el formato de los iPhone, necesita los complementos de Windows para ese fo
 **¿Cómo lo desinstalo?** En **Configuración → Aplicaciones → Aplicaciones instaladas**. Tus fotos no se tocan.
 
 **¿Dónde está el código?** Este repositorio solo contiene los instaladores; el código no es público. Las licencias de las bibliotecas que usa Imax están en `LICENCIAS.txt`, en la carpeta de instalación.
+
+## English
+
+**Imax is a fast, lightweight image viewer and editor for Windows 11.** Your photos are processed on your device and never uploaded.
+
+> The interface is currently in Spanish. **An English interface is coming soon.**
+
+- **View and organize:** browse folders, search photos by the text in them, find duplicates and compare two photos side by side.
+- **Edit:** crop, straighten, adjust light and color, apply filters, annotate, and remove the background from portraits.
+- **Scan documents:** straighten a photo of a page, hide personal data, add your signature and create searchable PDFs.
+- **Convert:** resize, rename or change the format of many photos at once, always as copies.
+
+**Install:** download `Imax-…-setup.exe` from the [latest release](https://github.com/Pyter429/imax-releases/releases/latest) and open it. Requires 64-bit Windows 11; no administrator rights needed. Windows may warn about an unknown publisher because Imax does not have a paid certificate yet.
+
+**Privacy:** no accounts, ads or usage tracking. Imax only connects to GitHub to check for and download updates, and you can turn off the automatic check. Updates are signed and never install without your permission.
 
 <sub>Las capturas usan imágenes y datos inventados.</sub>
