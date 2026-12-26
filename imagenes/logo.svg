@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Imax">
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="#ffb000"/>
+  <g fill="#1b1b1b">
+    <rect x="96" y="52" width="64" height="152" rx="12"/>
+    <path d="M52 84h16a8 8 0 0 1 8 8v72a8 8 0 0 1-8 8H52a8 8 0 0 1-8-8V92a8 8 0 0 1 8-8ZM188 84h16a8 8 0 0 1 8 8v72a8 8 0 0 1-8 8h-16a8 8 0 0 1-8-8V92a8 8 0 0 1 8-8Z" opacity=".45"/>
+  </g>
+</svg>
