@@ -66,7 +66,7 @@ HEIC, el formato de los iPhone, necesita los complementos de Windows para ese fo
 ## Privacidad
 
 - Las fotos, los documentos y la firma se procesan en tu equipo. No hay cuentas, anuncios ni estadísticas de uso.
-- Imax solo se conecta a internet para buscar y descargar versiones nuevas en GitHub. Las busca sola una vez al día como mucho, y puedes apagarlo en el menú `⋯`.
+- Imax solo se conecta a internet para buscar y descargar versiones nuevas en GitHub. Las busca sola una vez al día como mucho, y puedes apagarlo en la **Configuración** de Imax (`Ctrl+,`).
 - Las actualizaciones van firmadas y nunca se instalan sin tu permiso.
 - El original no cambia hasta que guardas, y lo que eliminas va a la Papelera.
 
@@ -82,10 +82,11 @@ HEIC, el formato de los iPhone, necesita los complementos de Windows para ese fo
 | Mejora automática | `M` | Buscar repetidas | `B` |
 | Girar | `R` | Cambiar varias fotos | `G` |
 | Guardar | `Ctrl+S` | Reducir para enviar | `L` |
+| Configuración | `Ctrl+,` | Todos los atajos | `F1` |
 
 ## Conviene saber
 
-- La interfaz está en español. **Próximamente también en inglés.**
+- La interfaz está en español y en inglés. Usa el idioma de Windows, y puedes cambiarlo en la **Configuración** de Imax (`Ctrl+,`).
 - Abrir un PDF convierte sus páginas en imágenes: el PDF nuevo no conserva enlaces ni formularios. No abre los que tienen contraseña.
 - El lector de texto puede equivocarse o saltarse algún renglón, sobre todo con letra a mano. Antes de compartir un documento con datos tapados, revísalo.
 - Las medidas de las fotos para trámites son las habituales. Confirma siempre las que pide tu trámite.
@@ -105,7 +106,7 @@ Para ver la ruta completa, pega cada una en la barra de direcciones del Explorad
 
 Es opcional: el antivirus dejará de revisar esas carpetas, así que añade solo esas dos, nunca `Descargas` ni el disco entero, y descarga Imax únicamente desde esta página.
 
-**¿Cómo lo desinstalo?** En **Configuración → Aplicaciones → Aplicaciones instaladas**. Tus fotos no se tocan.
+**¿Cómo lo desinstalo?** En la configuración de Windows: **Configuración → Aplicaciones → Aplicaciones instaladas**. Tus fotos no se tocan.
 
 **¿Dónde está el código?** Este repositorio solo contiene los instaladores; el código no es público. Las licencias de las bibliotecas que usa Imax están en `LICENCIAS.txt`, en la carpeta de instalación.
 
@@ -113,7 +114,7 @@ Es opcional: el antivirus dejará de revisar esas carpetas, así que añade solo
 
 **Imax is a fast, lightweight image viewer and editor for Windows 11.** Your photos are processed on your device and never uploaded.
 
-> The interface is currently in Spanish. **An English interface is coming soon.**
+> The interface is available in English and Spanish. It follows your Windows language, and you can change it in **Settings** (`Ctrl+,`).
 
 - **View and organize:** browse folders, search photos by the text in them, find duplicates and compare two photos side by side.
 - **Edit:** crop, straighten, adjust light and color, apply filters, annotate, and remove the background from portraits.
