@@ -21,7 +21,7 @@
 - Preparar fotos tamaño infantil, pasaporte o credencial, y hojas listas para imprimir.
 
 **Trabajar con documentos**
-- Enderezar y limpiar la foto de una hoja, y juntar varias en un PDF con texto que se puede buscar.
+- Enderezar y limpiar la foto de una hoja o una credencial, y juntar varias en un PDF con texto que se puede buscar.
 - Tapar teléfonos, correos, CURP, RFC o tarjetas antes de compartir.
 - Añadir tu firma o una marca de agua, copiar el texto y leer códigos QR y de barras.
 - Abrir archivos PDF, y reducir una foto para que quepa en un correo o trámite.
@@ -66,7 +66,7 @@ HEIC, el formato de los iPhone, necesita los complementos de Windows para ese fo
 ## Privacidad
 
 - Las fotos, los documentos y la firma se procesan en tu equipo. No hay cuentas, anuncios ni estadísticas de uso.
-- Imax solo se conecta a internet para buscar y descargar versiones nuevas en GitHub y, si tú lo pides, el modelo que mejora los bordes al quitar el fondo. Las versiones las busca sola una vez al día como mucho, y puedes apagarlo en la **Configuración** de Imax (`Ctrl+,`).
+- Imax solo se conecta a internet para buscar y descargar versiones nuevas en GitHub y, si tú lo pides, el modelo que mejora los bordes al quitar el fondo. Las versiones las busca sola cada vez que la abres, y puedes apagarlo en la **Configuración** de Imax (`Ctrl+,`).
 - Las actualizaciones van firmadas y nunca se instalan sin tu permiso.
 - El original no cambia hasta que guardas, y lo que eliminas va a la Papelera.
 
@@ -87,7 +87,8 @@ HEIC, el formato de los iPhone, necesita los complementos de Windows para ese fo
 ## Conviene saber
 
 - La interfaz está en español, inglés y portugués de Brasil. Usa el idioma de Windows, y puedes cambiarlo en la **Configuración** de Imax (`Ctrl+,`).
-- **Mejorar bordes**, al quitar el fondo, descarga un modelo de 224 MB la primera vez y necesita unos 7 GB de memoria libre. Sin él, el recorte rápido funciona igual.
+- **Mejorar bordes**, al quitar el fondo, descarga un modelo de 224 MB la primera vez y necesita unos 7 GB de memoria libre. Sin él, el recorte rápido funciona igual. Con él, eliges una vez bordes rápidos o mejorados e Imax lo recuerda.
+- **Guardar como** recuerda la carpeta que elijas para las copias y nunca sobrescribe otra foto por su cuenta.
 - Abrir un PDF convierte sus páginas en imágenes: el PDF nuevo no conserva enlaces ni formularios. No abre los que tienen contraseña.
 - El lector de texto puede equivocarse o saltarse algún renglón, sobre todo con letra a mano. Antes de compartir un documento con datos tapados, revísalo.
 - Las medidas de las fotos para trámites son las habituales. Confirma siempre las que pide tu trámite.
@@ -119,13 +120,13 @@ Es opcional: el antivirus dejará de revisar esas carpetas, así que añade solo
 
 - **View and organize:** browse folders, search photos by the text in them, find duplicates and compare two photos side by side.
 - **Edit:** crop, straighten, adjust light and color, apply filters, annotate, and remove the background from portraits, with an optional model for finer hair and edges (224 MB download, needs about 7 GB of free memory).
-- **Scan documents:** straighten a photo of a page, hide personal data, add your signature and create searchable PDFs.
+- **Scan documents:** straighten a photo of a page or ID card, hide personal data, add your signature and create searchable PDFs.
 - **Convert:** resize, rename or change the format of many photos at once, always as copies.
 
 **Install:** download `Imax-…-setup.exe` from the [latest release](https://github.com/Pyter429/imax-releases/releases/latest) and open it. Requires 64-bit Windows 11; no administrator rights needed. Windows may warn about an unknown publisher because Imax does not have a paid certificate yet.
 
 **Antivirus interrupting updates?** Some, such as AVG, scan every new version and may stop the installer. Wait for the scan to finish and try again. If it keeps happening, you can add `%LOCALAPPDATA%\Imax` and `%LOCALAPPDATA%\com.imax.app\actualizar` to its exceptions. This is optional: your antivirus will stop checking those two folders.
 
-**Privacy:** no accounts, ads or usage tracking. Imax only connects to GitHub to check for and download updates and, if you ask for it, the model that refines edges when removing the background. You can turn off the automatic update check. Updates are signed and never install without your permission.
+**Privacy:** no accounts, ads or usage tracking. Imax only connects to GitHub to check for and download updates and, if you ask for it, the model that refines edges when removing the background. It checks for updates each time it opens, and you can turn that off. Updates are signed and never install without your permission.
 
 <sub>Las capturas usan imágenes y datos inventados.</sub>
