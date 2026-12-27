@@ -31,6 +31,12 @@
 |---|---|
 | ![Editor con los filtros](imagenes/filtros.png) | ![Búsqueda de la palabra «recibo»](imagenes/buscar.png) |
 
+**Corregir el color con un toque:** Imax marca en la foto el negro, el blanco y los grises, y tú tocas los que quieras.
+
+| Buscar tonos | Antes y después |
+|---|---|
+| ![Niveles, con el punto negro, el blanco y tres grises marcados sobre la imagen](imagenes/tonos.png) | ![La misma imagen, amarillenta a la izquierda y corregida a la derecha](imagenes/niveles.png) |
+
 **De una foto torcida a un documento limpio**, con el teléfono y el correo tapados:
 
 ![Imax detecta la hoja en la foto de un recibo de ejemplo, la endereza y tapa el teléfono y el correo](imagenes/documento.gif)
