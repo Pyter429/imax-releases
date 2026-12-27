@@ -130,6 +130,12 @@ Es opcional: el antivirus dejará de revisar esas carpetas, así que añade solo
 - **Scan documents:** straighten a photo of a page or ID card, hide personal data, add your signature and create searchable PDFs.
 - **Convert:** resize, rename or change the format of many photos at once, always as copies.
 
+**Correct color with one tap:** Imax marks the black, the white and the grays in the photo, and you tap the ones you want. The screenshots show the interface in Spanish.
+
+| Find tones | Before and after |
+|---|---|
+| ![Levels, with the black point, the white point and three grays marked on the image](imagenes/tonos.png) | ![The same image, yellowish on the left and corrected on the right](imagenes/niveles.png) |
+
 **Install:** download `Imax-…-setup.exe` from the [latest release](https://github.com/Pyter429/imax-releases/releases/latest) and open it. Requires 64-bit Windows 11; no administrator rights needed. Windows may warn about an unknown publisher because Imax does not have a paid certificate yet.
 
 **Antivirus interrupting updates?** Some, such as AVG, scan every new version and may stop the installer. Wait for the scan to finish and try again. If it keeps happening, you can add `%LOCALAPPDATA%\Imax` and `%LOCALAPPDATA%\com.imax.app\actualizar` to its exceptions. This is optional: your antivirus will stop checking those two folders.
