@@ -17,7 +17,7 @@
 **Editar**
 - Recortar, enderezar, ajustar la luz y el color, aplicar filtros y anotar.
 - Mejora automática que analiza cada foto y comparación con el original.
-- Quitar el fondo de un retrato y poner un color u otra imagen.
+- Quitar el fondo de un retrato y poner un color u otra imagen, con un modelo opcional que separa mejor el pelo.
 - Preparar fotos tamaño infantil, pasaporte o credencial, y hojas listas para imprimir.
 
 **Trabajar con documentos**
@@ -66,7 +66,7 @@ HEIC, el formato de los iPhone, necesita los complementos de Windows para ese fo
 ## Privacidad
 
 - Las fotos, los documentos y la firma se procesan en tu equipo. No hay cuentas, anuncios ni estadísticas de uso.
-- Imax solo se conecta a internet para buscar y descargar versiones nuevas en GitHub. Las busca sola una vez al día como mucho, y puedes apagarlo en la **Configuración** de Imax (`Ctrl+,`).
+- Imax solo se conecta a internet para buscar y descargar versiones nuevas en GitHub y, si tú lo pides, el modelo que mejora los bordes al quitar el fondo. Las versiones las busca sola una vez al día como mucho, y puedes apagarlo en la **Configuración** de Imax (`Ctrl+,`).
 - Las actualizaciones van firmadas y nunca se instalan sin tu permiso.
 - El original no cambia hasta que guardas, y lo que eliminas va a la Papelera.
 
@@ -86,7 +86,8 @@ HEIC, el formato de los iPhone, necesita los complementos de Windows para ese fo
 
 ## Conviene saber
 
-- La interfaz está en español y en inglés. Usa el idioma de Windows, y puedes cambiarlo en la **Configuración** de Imax (`Ctrl+,`).
+- La interfaz está en español, inglés y portugués de Brasil. Usa el idioma de Windows, y puedes cambiarlo en la **Configuración** de Imax (`Ctrl+,`).
+- **Mejorar bordes**, al quitar el fondo, descarga un modelo de 224 MB la primera vez y necesita unos 7 GB de memoria libre. Sin él, el recorte rápido funciona igual.
 - Abrir un PDF convierte sus páginas en imágenes: el PDF nuevo no conserva enlaces ni formularios. No abre los que tienen contraseña.
 - El lector de texto puede equivocarse o saltarse algún renglón, sobre todo con letra a mano. Antes de compartir un documento con datos tapados, revísalo.
 - Las medidas de las fotos para trámites son las habituales. Confirma siempre las que pide tu trámite.
@@ -114,10 +115,10 @@ Es opcional: el antivirus dejará de revisar esas carpetas, así que añade solo
 
 **Imax is a fast, lightweight image viewer and editor for Windows 11.** Your photos are processed on your device and never uploaded.
 
-> The interface is available in English and Spanish. It follows your Windows language, and you can change it in **Settings** (`Ctrl+,`).
+> The interface is available in English, Spanish and Brazilian Portuguese. It follows your Windows language, and you can change it in **Settings** (`Ctrl+,`).
 
 - **View and organize:** browse folders, search photos by the text in them, find duplicates and compare two photos side by side.
-- **Edit:** crop, straighten, adjust light and color, apply filters, annotate, and remove the background from portraits.
+- **Edit:** crop, straighten, adjust light and color, apply filters, annotate, and remove the background from portraits, with an optional model for finer hair and edges (224 MB download, needs about 7 GB of free memory).
 - **Scan documents:** straighten a photo of a page, hide personal data, add your signature and create searchable PDFs.
 - **Convert:** resize, rename or change the format of many photos at once, always as copies.
 
@@ -125,6 +126,6 @@ Es opcional: el antivirus dejará de revisar esas carpetas, así que añade solo
 
 **Antivirus interrupting updates?** Some, such as AVG, scan every new version and may stop the installer. Wait for the scan to finish and try again. If it keeps happening, you can add `%LOCALAPPDATA%\Imax` and `%LOCALAPPDATA%\com.imax.app\actualizar` to its exceptions. This is optional: your antivirus will stop checking those two folders.
 
-**Privacy:** no accounts, ads or usage tracking. Imax only connects to GitHub to check for and download updates, and you can turn off the automatic check. Updates are signed and never install without your permission.
+**Privacy:** no accounts, ads or usage tracking. Imax only connects to GitHub to check for and download updates and, if you ask for it, the model that refines edges when removing the background. You can turn off the automatic update check. Updates are signed and never install without your permission.
 
 <sub>Las capturas usan imágenes y datos inventados.</sub>
