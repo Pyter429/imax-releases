@@ -17,6 +17,7 @@
 **Editar**
 - Recortar, enderezar, ajustar la luz y el color, aplicar filtros y anotar.
 - Mejora automática que analiza cada foto y comparación con el original.
+- Corregir el color con niveles y cuentagotas de negro, gris y blanco. Imax puede buscar esos tonos en la foto por ti.
 - Quitar el fondo de un retrato y poner un color u otra imagen, con un modelo opcional que separa mejor el pelo.
 - Preparar fotos tamaño infantil, pasaporte o credencial, y hojas listas para imprimir.
 
@@ -87,7 +88,7 @@ HEIC, el formato de los iPhone, necesita los complementos de Windows para ese fo
 ## Conviene saber
 
 - La interfaz está en español, inglés y portugués de Brasil. Usa el idioma de Windows, y puedes cambiarlo en la **Configuración** de Imax (`Ctrl+,`).
-- **Mejorar bordes**, al quitar el fondo, descarga un modelo de 224 MB la primera vez y necesita unos 7 GB de memoria libre. Sin él, el recorte rápido funciona igual. Con él, eliges una vez bordes rápidos o mejorados e Imax lo recuerda.
+- **Mejorar bordes**, al quitar el fondo, descarga un modelo de 182 MB la primera vez y necesita unos 2,5 GB de memoria libre mientras trabaja. Si no los hay, Imax te lo dice y te ayuda a conseguirlos. Sin el modelo, el recorte rápido funciona igual. Con él, eliges una vez bordes rápidos o mejorados e Imax lo recuerda.
 - **Guardar como** recuerda la carpeta que elijas para las copias y nunca sobrescribe otra foto por su cuenta.
 - Abrir un PDF convierte sus páginas en imágenes: el PDF nuevo no conserva enlaces ni formularios. No abre los que tienen contraseña.
 - El lector de texto puede equivocarse o saltarse algún renglón, sobre todo con letra a mano. Antes de compartir un documento con datos tapados, revísalo.
@@ -119,7 +120,7 @@ Es opcional: el antivirus dejará de revisar esas carpetas, así que añade solo
 > The interface is available in English, Spanish and Brazilian Portuguese. It follows your Windows language, and you can change it in **Settings** (`Ctrl+,`).
 
 - **View and organize:** browse folders, search photos by the text in them, find duplicates and compare two photos side by side.
-- **Edit:** crop, straighten, adjust light and color, apply filters, annotate, and remove the background from portraits, with an optional model for finer hair and edges (224 MB download, needs about 7 GB of free memory).
+- **Edit:** crop, straighten, adjust light and color, set levels with black, gray and white eyedroppers, apply filters, annotate, and remove the background from portraits, with an optional model for finer hair and edges (182 MB download, needs about 2.5 GB of free memory).
 - **Scan documents:** straighten a photo of a page or ID card, hide personal data, add your signature and create searchable PDFs.
 - **Convert:** resize, rename or change the format of many photos at once, always as copies.
 
