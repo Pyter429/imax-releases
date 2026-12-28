@@ -11,6 +11,7 @@
 
 **Ver y ordenar**
 - Recorrer una carpeta con miniaturas, zoom, pantalla completa y presentación.
+- Arrastrar una foto a una carpeta o a otro programa para copiarla.
 - Buscar fotos por el texto que contienen, encontrar repetidas y comparar dos lado a lado.
 - Cambiar el tamaño, el formato o el nombre de muchas fotos a la vez, siempre en copias.
 
@@ -18,7 +19,8 @@
 - Recortar, enderezar, ajustar la luz y el color, aplicar filtros y anotar.
 - Mejora automática que analiza cada foto y comparación con el original.
 - Corregir el color con niveles y cuentagotas de negro, gris y blanco. Imax puede buscar esos tonos en la foto por ti.
-- Quitar el fondo de un retrato y poner un color u otra imagen, con un modelo opcional que separa mejor el pelo.
+- Cambiar solo un color de la foto, como los azules del cielo, sin tocar los demás.
+- Desenfocar el fondo de un retrato o dejarlo en blanco y negro, o quitarlo y poner un color u otra imagen, con un modelo opcional que separa mejor el pelo.
 - Preparar fotos tamaño infantil, pasaporte o credencial, y hojas listas para imprimir.
 
 **Trabajar con documentos**
@@ -126,7 +128,7 @@ Es opcional: el antivirus dejará de revisar esas carpetas, así que añade solo
 > The interface is available in English, Spanish and Brazilian Portuguese. It follows your Windows language, and you can change it in **Settings** (`Ctrl+,`).
 
 - **View and organize:** browse folders, search photos by the text in them, find duplicates and compare two photos side by side.
-- **Edit:** crop, straighten, adjust light and color, set levels with black, gray and white eyedroppers, apply filters, annotate, and remove the background from portraits, with an optional model for finer hair and edges (182 MB download, needs about 2.5 GB of free memory).
+- **Edit:** crop, straighten, adjust light and color, set levels with black, gray and white eyedroppers, change a single color, apply filters, annotate, and blur the background of portraits, turn it black and white or remove it, with an optional model for finer hair and edges (182 MB download, needs about 2.5 GB of free memory).
 - **Scan documents:** straighten a photo of a page or ID card, hide personal data, add your signature and create searchable PDFs.
 - **Convert:** resize, rename or change the format of many photos at once, always as copies.
 
